@@ -419,7 +419,7 @@ This category covers everything that saves you from writing every visual style b
 | [UIkit](https://getuikit.com/) | A lighter, modular alternative to Bootstrap-style frameworks. |
 
 <details>
-<summary>Show all 21 tools</summary>
+<summary>Show all 22 tools</summary>
 
 | Name | Best for |
 |---|---|
@@ -439,6 +439,7 @@ This category covers everything that saves you from writing every visual style b
 | [PostCSS](https://postcss.org/) | Plugin-based CSS transforms (autoprefixing, future syntax) under the hood. |
 | [Lightning CSS](https://lightningcss.dev/) | Very fast parsing/minifying, often used inside other tools. |
 | [Modern Normalize](https://github.com/sindresorhus/modern-normalize) | Resetting inconsistent browser default styles before you start. |
+| [MixtureTool Color Picker](https://mixturetool.win/tools/color-picker) | Pick colors in-browser, sample your screen in supported browsers, and copy HEX, RGB, or HSL values. |
 
 </details>
 
