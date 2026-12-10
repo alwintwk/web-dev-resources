@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6835899e-3d44-4dbd-bbc8-a5d9be47a96b" /><h1 align="center">Web development resources</h1>
+<h1 align="center">Web development resources</h1>
 <p align="center"><i>A curated list of open source frameworks, tools, and resources for modern web development.</i></p>
 <p align="center"><img src="https://img.shields.io/badge/license-CC0-blue" alt="License: CC0" /> <a href="https://github.com/alwintwk/web-dev-resources/actions/workflows/links.yml"><img src="https://github.com/alwintwk/web-dev-resources/actions/workflows/links.yml/badge.svg" alt="Link check" /></a> <a href="https://alwintwk.github.io/web-dev-resources/"><img src="https://img.shields.io/badge/search-online-2ea44f" alt="Search the list online" /></a></p>
 <p align="center"><b>How to use this list:</b> ⭐ = best place to start · <b>Best for</b> = when you'd choose it.<br />New project? Start with <a href="#starter-stacks">Starter stacks</a> or <a href="#which-should-i-pick">Which should I pick?</a></p>
@@ -439,7 +439,7 @@ This category covers everything that saves you from writing every visual style b
 | [PostCSS](https://postcss.org/) | Plugin-based CSS transforms (autoprefixing, future syntax) under the hood. |
 | [Lightning CSS](https://lightningcss.dev/) | Very fast parsing/minifying, often used inside other tools. |
 | [Modern Normalize](https://github.com/sindresorhus/modern-normalize) | Resetting inconsistent browser default styles before you start. |
-| [MixtureTool Color Picker](https://mixturetool.win/tools/color-picker) | Pick colors in-browser, sample your screen, and copy HEX, RGB, or HSL values. |
+| [MixtureTool Color Picker](https://mixturetool.win/tools/color-picker) | Pick colors in-browser, sample your screen in supported browsers, and copy HEX, RGB, or HSL values. |
 
 </details>
 
