@@ -1287,9 +1287,10 @@ Analytics tells you who's visiting your site and what they're clicking — footp
 | ⭐ [Uptime Kuma](https://github.com/louislam/uptime-kuma) | Want self-hosted uptime checks and status pages without paying for SaaS. |
 | [Umami](https://umami.is/) | Alternative self-hosted analytics if you want to run your own instance. |
 | [PostHog](https://posthog.com/) | Need product analytics, session replay, and feature flags in one tool. |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) | Need ten free hosted HTTP, ping or TCP monitors and one status page. |
 
 <details>
-<summary>Show all 8 tools</summary>
+<summary>Show all 9 tools</summary>
 
 | Name | Best for |
 |---|---|
