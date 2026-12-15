@@ -1456,13 +1456,14 @@ This is about the small metadata details that decide whether your site looks pol
 | [Maskable.app](https://maskable.app/) | Checking a PWA icon won't get cropped weird on Android. |
 
 <details>
-<summary>Show all 8 tools</summary>
+<summary>Show all 9 tools</summary>
 
 | Name | Best for |
 |---|---|
 | [Open Graph protocol](https://ogp.me/) | Learning the tags behind rich link previews — the spec itself. |
 | [Satori](https://github.com/vercel/satori) | Generating share-image (OG image) SVGs/PNGs dynamically from HTML/CSS. |
 | [Schema.org](https://schema.org/) | Looking up the structured-data vocabulary search engines actually understand. |
+| [Akii Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/schema-markup/SKILL.md) | Generate and audit JSON-LD for a single page in Claude Code. |
 
 </details>
 
