@@ -995,13 +995,14 @@ Testing means running your code against expected outcomes automatically, instead
 | [Mocha](https://mochajs.org/) | Flexible test runner for legacy or highly customized setups. |
 
 <details>
-<summary>Show all 16 tools</summary>
+<summary>Show all 17 tools</summary>
 
 | Name | Best for |
 |---|---|
 | [Cypress](https://www.cypress.io/) | Debugging E2E tests visually with an interactive test runner. |
 | [WebdriverIO](https://webdriver.io/) | Testing across many browsers plus real mobile devices. |
 | [Puppeteer](https://pptr.dev/) | Scripting and automating Chrome specifically, not full cross-browser testing. |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Testing role-based workflows in separate signed-in Chromium profiles with Playwright or MCP. |
 | [Selenium](https://www.selenium.dev/) | Cross-language, cross-browser automation in large enterprise test suites. |
 | [Testing Library](https://testing-library.com/) | Write component tests that mimic how real users interact. |
 | [Storybook](https://storybook.js.org/) | Build and visually test UI components in isolation from the app. |
