@@ -956,10 +956,11 @@ A linter reads your code and flags mistakes or bad patterns before you run it, l
 | [Biome](https://biomejs.dev/) | Want one fast tool instead of separate linter and formatter. |
 
 <details>
-<summary>Show all 16 tools</summary>
+<summary>Show all 17 tools</summary>
 
 | Name | Best for |
 |---|---|
+| [BestJSON](https://bestjson.com/) | Format and validate saved JSON in your browser without an account. |
 | [Oxc (oxlint)](https://oxc.rs/) | Speed up linting on a large codebase; complements ESLint. |
 | [dprint](https://dprint.dev/) | Need a fast, pluggable formatter outside the JS ecosystem too. |
 | [Stylelint](https://stylelint.io/) | Linting CSS specifically, catching typos and bad practices. |
